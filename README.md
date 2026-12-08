@@ -1,5 +1,4 @@
-Bhuvana Kodathi Srinivas GRC and Risk Management portfolio
-- ISO 27001 Policy Framework, Risk Register, and interactive dashboards
+
 
 ## About this portfolio
 
@@ -52,7 +51,6 @@ This portfolio demonstrates practical GRC (Governance, Risk & Compliance) and Ri
 **Files:**
 - `PayFlow_Risk_Register.xlsx` — Full risk register with heat map and summary dashboard
 - `PayFlow_Risk_Remediation_Plan.docx` — Prioritised remediation plan for all 26 risks
-- `payflow-risk-dashboard.html` — [View the live interactive dashboard](https://bhuvanaks23.github.io/GRC-Portfolio/payflow-risk-dashboard.html)
 
 ## Skills demonstrated
 
